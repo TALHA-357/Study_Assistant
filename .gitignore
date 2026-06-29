@@ -1,0 +1,70 @@
+# ==========================================
+# Root .gitignore for StudyRAG Monorepo
+# ==========================================
+
+# System / OS files
+.DS_Store
+Thumbs.db
+*.pem
+
+# ==========================================
+# Backend (Python / FastAPI)
+# ==========================================
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Backend configuration & environment keys (contains API keys)
+backend/.env
+backend/.env.local
+backend/.env.*.local
+!backend/.env.example
+
+# Local State / Databases / JSON database files
+# (Avoid pushing local user profiles, test history, or vector store collections)
+backend/chroma_db/
+backend/users.json
+backend/document_history.json
+backend/attempted_tests.json
+
+# Logs
+backend/*.log
+
+# ==========================================
+# Frontend (Next.js / React)
+# ==========================================
+
+# Dependency directories
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Frontend environment variables
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+!frontend/.env.example
+
+# Vercel integration
+frontend/.vercel/
+
+# Logs
+frontend/*.log
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.eslintcache
