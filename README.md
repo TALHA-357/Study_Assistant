@@ -2,6 +2,13 @@
 
 StudyRAG (ExamPrep AI) is an agentic, AI-powered study assistant designed to transform uploaded learning materials (PDFs, Word documents, PowerPoint presentations) into structured, high-quality concept guides and custom practice exams. 
 
+<img width="1854" height="914" alt="image" src="https://github.com/user-attachments/assets/526f170c-afc8-4c70-b42b-8c38ea9f4b0e" />
+
+
+https://github.com/user-attachments/assets/0112ebe7-c037-4eab-8eaf-63ab8b805b00
+
+
+
 By leveraging **FastAPI**, **Next.js**, **LangGraph**, and **ChromaDB**, the system implements autonomous LLM agents that process document chunks in parallel, generate multiple question formats, and programmatically validate and self-correct their outputs to ensure high-fidelity educational content.
 
 ---
